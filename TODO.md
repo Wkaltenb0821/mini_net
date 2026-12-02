@@ -3,8 +3,8 @@
   *Next steps for our project*
 
 ## In Progress
-- Presentation
+- Nothing!
 
 ## Future Plans
--
+- Done with mininet (for now)
 
